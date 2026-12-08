@@ -7,10 +7,10 @@ const connection = mysql.createPool({
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME,
   waitForConnections: true,
-  connectionLimit: 10,
+  connectionLimit: 3,
   queueLimit: 0,
   ssl: {
-    rejectUnauthorized: false   // <-- important for Railway proxy
+    rejectUnauthorized: false
   }
 });
 

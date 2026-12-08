@@ -1,3 +1,4 @@
+  require('dotenv').config();
   const express = require('express');
   const cors = require('cors');
   const bcrypt = require('bcrypt');
@@ -7,7 +8,6 @@
   const roleCheck = require('./middleware/rolecheckMiddleware');
   const validate = require('./middleware/validationMiddleware');
   const { registerSchema, carSchema, bookingSchema } = require('./validation/schemas');
-  require('dotenv').config();
 
   const PORT = process.env.PORT || 10000;
   const JWT_SECRET = process.env.JWT_SECRET;
