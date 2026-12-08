@@ -6,7 +6,7 @@ function authMiddleware(req, res, next) {
 
   const token = header.split(' ')[1];
   try {
-    const decoded = jwt.verify(token, 'secretkey'); 
+    const decoded = jwt.verify(token, 'supersecretkey'); 
     req.user = decoded; // { id, role }
     next();
   } catch (err) {
